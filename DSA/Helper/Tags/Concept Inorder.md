@@ -1,0 +1,1 @@
+When inorder traversal, we get accending ordered numbers in BST. Use this to your advantage.
